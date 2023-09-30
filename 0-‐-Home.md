@@ -3,8 +3,8 @@ Welcome to ARScavHunt/ScavengAR Quest wiki!
 ### Table of Contents:
 Your final project documentation should consist of these six parts:
 
-0. [Getting Started](https://github.com/eecs441staff/441template/wiki/0.-Getting-Started)
-1. [Model and Engine](https://github.com/eecs441staff/441template/wiki/1.-Model-and-Engine)
-2. [APIs and Controller](https://github.com/eecs441staff/441template/wiki/3.-APIs-and-Controller)
-3. [View UIUX](https://github.com/eecs441staff/441template/wiki/4.-View-UIUX)
-4. [Team Roster](https://github.com/eecs441staff/441template/wiki/Team-Roster)
+1. [Getting Started](https://github.com/zjweiss/arscavhunt/wiki/1-%E2%80%90-Getting-Started)
+2. [Model and Engine](https://github.com/zjweiss/arscavhunt/wiki/2-%E2%80%90-Model-and-Engine)
+3. [APIs and Controller](https://github.com/zjweiss/arscavhunt/wiki/3-%E2%80%90-APIs-and-Controller)
+4. [View UI/UX](https://github.com/zjweiss/arscavhunt/wiki/4-%E2%80%90-View-UI-UX)
+5. [Team Roster](https://github.com/zjweiss/arscavhunt/wiki/5-%E2%80%90-Team-Roster)
