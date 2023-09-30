@@ -1,8 +1,6 @@
 Welcome to ARScavHunt/ScavengAR Quest wiki!
 
 ### Table of Contents:
-Your final project documentation should consist of these six parts:
-
 1. [Getting Started](https://github.com/zjweiss/arscavhunt/wiki/1-%E2%80%90-Getting-Started)
 2. [Model and Engine](https://github.com/zjweiss/arscavhunt/wiki/2-%E2%80%90-Model-and-Engine)
 3. [APIs and Controller](https://github.com/zjweiss/arscavhunt/wiki/3-%E2%80%90-APIs-and-Controller)
