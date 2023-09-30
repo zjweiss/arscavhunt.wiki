@@ -1,14 +1,19 @@
 **THIS PAGE IS CURRENTLY A PLACEHOLDER AND WILL BE UPDATED WITH EACH TEAM MEMBER'S FINAL CONTRIBUTIONS**
 
-## Abbie **FIXME**
+## Abbie
+**FIXME**
 
-## Janice **FIXME**
+## Janice
+**FIXME**
 
-## Rohan **FIXME**
+## Rohan
+**FIXME**
 
-## Shaan **FIXME**
+## Shaan
+**FIXME**
 
-## Zach **FIXME**
+## Zach
+**FIXME**
 
 
 Last editied: 09/30/2023
