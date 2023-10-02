@@ -6,7 +6,7 @@ We will be maintaining a backend engine that will be hosted on AWS. We will be u
 
 These endpoints update and retrieve data from our User database. The Users API handles:
 
-### `POST` /adduser/
+### POST `/adduser/`
 
 This API endpoint will accept the following JSON information, and will return a token that validates their identity and TTL. This endpoint will be using Google's OAuth API to verify their login information.
 
@@ -71,10 +71,10 @@ This endpoint will be using a "leaderboard entry" which can be seen below:
 
 This will have two endpoints:
 
-### `GET` /leaderboard/
+### GET `/leaderboard/`
 
 This endpoint will return a list of all the "leaderboard entries" sorted by descending score value.
 
-### `POST` /leaderboard/
+### POST `/leaderboard/`
 
 This endpoint will accept a new "leaderboard entry" and add it to the leaderboard database.
