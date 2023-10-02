@@ -8,7 +8,7 @@ These endpoints update and retrieve data from our User database. The Users API h
 
 ### `POST` /adduser/
 
-This API endpoint will accept the following JSON information, and will return a token that validates their identity and TTL.
+This API endpoint will accept the following JSON information, and will return a token that validates their identity and TTL. This endpoint will be using Google's OAuth API to verify their login information.
 
 ```
 {
