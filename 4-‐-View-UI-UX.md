@@ -101,6 +101,7 @@ How does the new design solve this pain point?
 ## Login Page
 As logging into ScavengAR Quest is not one of the core features of this app (but it is crucial to complete other operations), we implemented a basic "login" screen (seen below) that allows users to login just by inputting their username.
 
-![PNG image](https://github.com/zjweiss/arscavhunt/assets/70495470/b2e4997d-30d9-472b-881c-5cb1b1bffc3c)
+
+<img src="https://github.com/zjweiss/arscavhunt/assets/70495470/b2e4997d-30d9-472b-881c-5cb1b1bffc3c" height="500">
 
 
