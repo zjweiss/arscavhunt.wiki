@@ -35,15 +35,57 @@ Rohan Nagavardhan | Abbie Tooman | Lasya Mantha | https://youtu.be/4xHlHrH8Jjc
 Link: [https://youtu.be/HXhO797vdoE](https://youtu.be/HXhO797vdoE)
 
 # UI/UX Design
-**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will dive in deeper on each of the main areas of the app and focus on how the "core" UIUX" features work and not smaller UIUX features such as back buttons or the bottom tab bar.
+**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Users found some of our navigational features counterintuitive and found it hard to navigate to/from some of the pages. Some of the major improvements that our final UI design included are a navigation bar on the bottom of every page, back buttons on every page, and being more specific about when the user is verifying their location.
+
+Below, we will dive in deeper on each of the main areas of the app and focus on how the "core" UIUX" features work and not smaller UIUX features such as back buttons or the bottom tab bar.
 
 ## Quest Management
+
+### Homepage
+Main Pain Point: **Users struggled with finding and selecting quests.**
+
+How does the new design solve this pain point?
+* Prioritize available quests and highlight currently in-progress quests rather than in-app notifications.
+* Make it explicit which quests are active with a progress indicator and section in the feed.
+* Move notifications to the top, and added an indicator to softly indicate to the user that events have occurred during their inactivity.
+
+### Quest Details
+Main Pain Point: **Users were confused by which subquests were complete and which ones weren’t**
+
+How does the new design solve this pain point?
+* Adds a simple status under the header to indicate how many have been completed, and how many still need to be completed.
+* Adds a check indicator at the top of each subquest card to explicitly indicate whether a quest has been completed or not.
+* Adds a visual component to each subquest (thumbnail picture)
+
 ![FINAL UIUX](https://github.com/zjweiss/arscavhunt/assets/70495470/0a08e75a-3007-4d56-bb82-2756e4037f20)
 
 ## Location Info + Verification
+
+### Location Details
+Main Pain Point: **Text-dense, too much information tied up in sentences**
+
+How does the new design solve this pain point?
+* Adds tags to show highlights about each subquest location
+* A brief description of the subquest
+* Clear call to action that allows users to indicate they’ve arrived or successfully completed a subquest
+
+### Location Verification
+Main Pain Point: **30% success rate when asking users to verify their location**
+
+How does the new design solve this pain point?
+* Make it explicit that they must click a button to verify their location 
+* Add a visible green indicator to show that the GPS location is verified
+
 ![FINAL UIUX-2](https://github.com/zjweiss/arscavhunt/assets/70495470/2a901194-9b4f-4ec9-a65c-7aacdb4bf4ef)
 
 ## Leaderboard + Rewards
+Main Pain Point: **Users found the page overwhelming and didn't like how the reward page was only accessible through the leaderboard**
+
+How does the new design solve this pain point?
+* Simplified the design of the page to make it more readable for users
+* Redesigned rewards page to match rest of the simplified UI design
+* The rewards should be generally accessible from anywhere in the app
+
 ![FINAL UIUX-3](https://github.com/zjweiss/arscavhunt/assets/70495470/58be7da1-9f4e-4902-8768-7616737db88f)
 
 ## Miscellaneous (Account Management)
