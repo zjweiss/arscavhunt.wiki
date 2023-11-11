@@ -89,5 +89,12 @@ How does the new design solve this pain point?
 ![FINAL UIUX-3](https://github.com/zjweiss/arscavhunt/assets/70495470/58be7da1-9f4e-4902-8768-7616737db88f)
 
 ## Miscellaneous (Account Management)
+Main Pain Point: **Users found the account management pages confusing, as they didn't know what info was required**
+
+How does the new design solve this pain point?
+* Split up pages to eliminate confusion of what is required
+* Moved the notifications page from the home screen to a separate page
+
+
 ![FINAL UIUX-4](https://github.com/zjweiss/arscavhunt/assets/70495470/3b9ad670-f4a6-4e74-b9ab-b708dc295f61)
 
