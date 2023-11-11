@@ -2,7 +2,6 @@ ScavengAR Quest is designing their UI to have a lightweight and fun interface wh
 
 # UI/UX Flow Map
 The UI/UX Flow Map below shows the interaction between the various screens in the ScavengAR app.
-
 ![flow diagram](https://github.com/zjweiss/arscavhunt/assets/70495470/ab8a620c-c715-405b-9278-189e78abd6f1)
 
 
@@ -36,4 +35,4 @@ Rohan Nagavardhan | Abbie Tooman | Lasya Mantha | https://youtu.be/4xHlHrH8Jjc
 Link: [https://youtu.be/HXhO797vdoE](https://youtu.be/HXhO797vdoE)
 
 # UI/UX Design
-**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will  dive in deeper on each of the main 
+**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will dive in deeper on each of the main areas of the app.
