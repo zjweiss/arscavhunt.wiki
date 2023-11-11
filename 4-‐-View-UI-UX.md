@@ -36,3 +36,16 @@ Link: [https://youtu.be/HXhO797vdoE](https://youtu.be/HXhO797vdoE)
 
 # UI/UX Design
 **Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will dive in deeper on each of the main areas of the app.
+
+## Quest Management
+![FINAL UIUX](https://github.com/zjweiss/arscavhunt/assets/70495470/0a08e75a-3007-4d56-bb82-2756e4037f20)
+
+## Location Info + Verification
+![FINAL UIUX-2](https://github.com/zjweiss/arscavhunt/assets/70495470/2a901194-9b4f-4ec9-a65c-7aacdb4bf4ef)
+
+## Leaderboard + Rewards
+![FINAL UIUX-3](https://github.com/zjweiss/arscavhunt/assets/70495470/58be7da1-9f4e-4902-8768-7616737db88f)
+
+## Miscellaneous (Account Management)
+![FINAL UIUX-4](https://github.com/zjweiss/arscavhunt/assets/70495470/3b9ad670-f4a6-4e74-b9ab-b708dc295f61)
+
