@@ -35,7 +35,7 @@ Rohan Nagavardhan | Abbie Tooman | Lasya Mantha | https://youtu.be/4xHlHrH8Jjc
 Link: [https://youtu.be/HXhO797vdoE](https://youtu.be/HXhO797vdoE)
 
 # UI/UX Design
-**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will dive in deeper on each of the main areas of the app.
+**Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Below, we will dive in deeper on each of the main areas of the app and focus on how the "core" UIUX" features work and not smaller UIUX features such as back buttons or the bottom tab bar.
 
 ## Quest Management
 ![FINAL UIUX](https://github.com/zjweiss/arscavhunt/assets/70495470/0a08e75a-3007-4d56-bb82-2756e4037f20)
