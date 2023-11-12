@@ -57,7 +57,7 @@ How does the new design solve this pain point?
 * Adds a check indicator at the top of each subquest card to explicitly indicate whether a quest has been completed or not.
 * Adds a visual component to each subquest (thumbnail picture)
 
-![FINAL UIUX](https://github.com/zjweiss/arscavhunt/assets/70495470/0a08e75a-3007-4d56-bb82-2756e4037f20)
+![FINAL UIUX-5](https://github.com/zjweiss/arscavhunt/assets/70495470/1e7c3dc1-8f27-4c53-a907-a7c0b458f177)
 
 ## Location Info + Verification
 
@@ -95,8 +95,7 @@ How does the new design solve this pain point?
 * Split up pages to eliminate confusion of what is required
 * Moved the notifications page from the home screen to a separate page
 
-
-![FINAL UIUX-4](https://github.com/zjweiss/arscavhunt/assets/70495470/3b9ad670-f4a6-4e74-b9ab-b708dc295f61)
+![FINAL UIUX-6](https://github.com/zjweiss/arscavhunt/assets/70495470/1ee9f7f3-c153-4d17-aed8-daed1c22241c)
 
 ## Login Page
 As logging into ScavengAR Quest is not one of the core features of this app (but it is crucial to complete other operations), we implemented a basic "login" screen (seen below) that allows users to login just by inputting their username.
