@@ -16,7 +16,7 @@ These endpoints update and retrieve data from our Users database. The Users API 
 
 ### `POST /users/<user_id>/quests/<quest_id>/accept`
 
-### `/users/<user_id>/quests/<quest_id>/locations/<location_id>/submit_checkpoint`
+### `POST /users/<user_id>/quests/<quest_id>/locations/<location_id>/submit_checkpoint`
 
 ### `POST /users/create/`
 
