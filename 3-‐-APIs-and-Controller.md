@@ -12,7 +12,7 @@ These endpoints update and retrieve data from our Users database. The Users API 
 
 ### `GET /users/<user_id>/quests/<quest_id>`
 
-### `POST /login/
+### `POST /login/`
 
 ### `POST /users/<user_id>/quests/<quest_id>/accept`
 
