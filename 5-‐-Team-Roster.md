@@ -1,5 +1,3 @@
-**THIS PAGE IS CURRENTLY A PLACEHOLDER AND WILL BE UPDATED WITH EACH TEAM MEMBER'S FINAL CONTRIBUTIONS**
-
 ## Abbie
 **FIXME**
 
@@ -13,7 +11,4 @@
 **FIXME**
 
 ## Zach
-**FIXME**
-
-
-Last editied: 09/30/2023
+Zach's focus on this project
