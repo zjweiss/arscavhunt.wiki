@@ -10,6 +10,7 @@
 * SIMPLEJSON https://pypi.org/project/simplejson/
 *
 
+ADD NOTE ABOUT SELF SIGNED CERT
 
 
 ## Frontend
