@@ -18,22 +18,6 @@ We initially proposed a UI design and conducted usability studies with U-M stude
 <img width="898" alt="Screenshot 2023-11-11 at 4 15 24 PM" src="https://github.com/zjweiss/arscavhunt/assets/70495470/8e05e2f4-2071-46a5-82ea-996dc61ff292">
 
 
-
-## Individual UIUX Interviews
-<b id="docs-internal-guid-d50052a1-7fff-df95-06f9-fef46de555c6" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"> 
-
-Tester | Recorder | Test Participant | Video Link
--- | -- | -- | --
-Zach Weiss | Shaan Patel | Zhaoyuan Liang | https://youtu.be/JgbWEvc_vtY
-Zach Weiss | Shaan Patel | Dylan Revsine | https://youtu.be/y9EzyMxqxVc
-Zach Weiss | Rohan Nagavardhan | Mike Poon | https://youtu.be/NZIOttrFr-4
-Zach Weiss | Abbie Tooman | Vanessa Kang | https://youtu.be/OljKBBOovdU
-Rohan Nagavardhan | Abbie Tooman | Lasya Mantha | https://youtu.be/4xHlHrH8Jjc
-</b>
-
-## Best of Moments
-Link: [https://youtu.be/HXhO797vdoE](https://youtu.be/HXhO797vdoE)
-
 # UI/UX Design
 **Given the findings in our usability study, we knew that we needed to make changes to our UI to improve it for our app's users.** Users found some of our navigational features counterintuitive and found it hard to navigate to/from some of the pages. Some of the major improvements that our final UI design included are a navigation bar on the bottom of every page, back buttons on every page, and being more specific about when the user is verifying their location.
 
