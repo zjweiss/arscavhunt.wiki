@@ -6,9 +6,8 @@
 
 
 **FOR THE BACKEND... YOU MUST FOLLOW THE EECS 441 TUTORIALS, BUT YOU SHOULD ALSO INSTALL THE FOLLOWING PYTHON LIBRARIES:
-* SHORTUIUD https://pypi.org/project/shortuuid/
-* SIMPLEJSON https://pypi.org/project/simplejson/
-*
+* [`shortuuid`](https://pypi.org/project/shortuuid/)
+* [`simplejson`](https://pypi.org/project/simplejson/)
 
 ADD NOTE ABOUT SELF SIGNED CERT
 
