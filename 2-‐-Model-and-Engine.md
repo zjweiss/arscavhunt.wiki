@@ -33,12 +33,6 @@
 
 # Database Schemas
 
-### Users
+## Pseudocode
 
-### Locations
-
-### quest_locations
-
-### team_quest_locations_status
-
-### team_users
+## Visualization
