@@ -5,7 +5,7 @@
 **FIXME**
 
 ## Rohan
-**FIXME**
+Rohan's focus on this project was developing the backend business logic, including database administration. Prior to this class, Rohan had some experience backend web development from internships as well as personal projects, but didn't have any experience with the Django framework. Furthermore, he had some experience with database administration from previous coursework, but this project challenged his existing knowledge of SQL when crafting queries used by our backend. Rohan's main contribution designing the database schema, implementing backend endpoints, and revamping our backend & database design to enable easy, intuitive multiplayer experience. For the app's multiplayer experience, Rohan altered the design to store teams. Teams served as a method of indirection, allowing users on a team to concurrently work towards completing sub-quests.
 
 ## Shaan
 **FIXME**
