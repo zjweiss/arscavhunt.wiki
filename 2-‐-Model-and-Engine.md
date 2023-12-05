@@ -56,7 +56,7 @@ CREATE TABLE users (
 ```
 
 #### `teams`
-The `teams` database contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible  team code that the user must input to join a team in multi player mode.
+The `teams` table contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible  team code that the user must input to join a team in multi player mode.
 
 ```sql
 CREATE TABLE teams (
@@ -66,7 +66,7 @@ CREATE TABLE teams (
 ```
 
 #### `team_users`
-The `team_users` database
+The `team_users` table maintains the mapping of which users are on a particular team. If users with id 1 and 3 are on `team_id` 441, then there will be two rows with team_id 441.
 
 ```sql
 CREATE TABLE team_users (
@@ -78,6 +78,8 @@ CREATE TABLE team_users (
 ```
 
 #### `quests`
+The `quests` table maintains the high level metadata for the quest as a whole. This table does not deal with any particular quests, but contains information for the quest as a whole. This table contains information such as the name, description, and thumbnail for the quest. The `id` column is the id that is used internally to identify the quest, and is not exposed to the user. The `id` column is used in API requests to identify the quest.
+
 ```sql
 CREATE TABLE quests (
   id serial PRIMARY KEY,
@@ -127,6 +129,8 @@ CREATE TABLE team_quest_locations_status (
 ```
 
 #### `tags`
+The `tags` table defines all of the possible "tags" that location can be tagged with. These tagged are displayed as the [blue bubbles](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LocationDetails.swift#L65) on the location details page. The approach of having a `tags` table and the `location_tag` table was chosen to make the tags more reusable and applicable for additional locations, but in retrospect it might have been easier to just hardcode the tags into the `locations` table as a new column of comma separated values.
+
 ```sql
 CREATE TABLE tags (
   id serial PRIMARY KEY,
@@ -135,6 +139,8 @@ CREATE TABLE tags (
 ```
 
 #### `location_tag`
+The `location_tag` table maps the id from the `tags` table to a specific location id. This table is what actually populates a location with a tag.
+
 ```sql
 CREATE TABLE location_tag (
   location_id int NOT NULL REFERENCES locations(id),
