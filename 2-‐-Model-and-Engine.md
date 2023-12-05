@@ -2,7 +2,8 @@
 <img src="https://github.com/zjweiss/arscavhunt/assets/70495470/4ce81f05-32b8-4617-b048-313d7a572a67" height="500">
 
 # Engine Architecture
-![Revised Engine drawio](https://github.com/zjweiss/arscavhunt/assets/73859158/fb3c909b-651a-4ed4-8207-76bfe2053d3a)
+![Revised engine drawio](https://github.com/zjweiss/arscavhunt/assets/70495470/26e123d9-067e-4cac-bdd0-2ba4a514d77d)
+
 
 # Design Overview
 
@@ -23,7 +24,7 @@ The Augmented Reality engine was powered by Apple's [ARKit](https://developer.ap
 Augmented Reality was implemented by [opening](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L27) the `.scn` file whose filename was passed to the frontend by the server. We would then [extract](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L28) the model itself from the larger scene, and [anchor](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L54) it to a particular spot on the screen. Each model was given a different anchor point, as each model was a different size and should be anchored appropriately (so that it looked "right").
 
 ### Leaderboard
-**TODO**
+The leaderboard functions by making a request to the `/users/` endpoint which returns a list of all of the users that are a part of the app. These users are sorted in descending order by the number of points that they have. The list of users also has their "place" computer on the backend. As a result, the frontend simply has to [unwrap](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/scavengARQuest/scavengARQuest/LeaderboardPage.swift#L144) the list of users and display them. The only computation that the frontend does is that it will highlight the currently logged in user in a different color so that it is easier for a user to see their ranking. This is done in the [LeaderboardRow](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/scavengARQuest/scavengARQuest/LeaderboardRow.swift#L44) struct.
 
 ## Backend
 The backend of the server did not perform any powerful computations beyond maintaining an accessible API so that the frontend could access the database. All of the API endpoints merely returned data from the database without any meaningful additional computations. Below, we will discuss some of the more notable parts of the backend engine.
@@ -35,8 +36,8 @@ All of the image media is stored on the backend server under the `SERVER_IP/medi
 This endpoint serves all of the images required to help power the app, and the images are accessible to other (non app) users too. There is no verification that the media request is originating from the app.
 
 
-### All Available Quests
-**TODO**
+### Available Quests
+The available quests are returned to the frontend of the server via an API endpoint, and the backend determines which quests a user has active/inactive by looking at the user's user ID and [determining](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L102) which teams they are on and which quests those teams are working on. This data is then simply returned to the frontend.
 
 ### Accept Quest
 **TODO**
@@ -109,7 +110,7 @@ CREATE TABLE quests (
 ```
 
 #### `locations`
-The `locations` table contains all of the metadata and information for a specific location. An entry in the locations table is not linked with a particular quest, as some locations could be in multiple quests (in the MVP, each location is unique to a quest, but we were looking towards future growth of the app). This table contains metadata such as the longitude and latitude of the landmark as well as the distance_threshold in meters to recieve credit for going to that location. Most locations have a distance_threshold of ~300 meters. The `ar_file` column is used to identify if a location has AR enabled, and if so which file to use. The AR files are stored on the device itself as some of files can be rather large (~12 Mb). If the `ar_file` column contains the empty string, then AR is disabled.
+The `locations` table contains all of the metadata and information for a specific location. An entry in the locations table is not linked with a particular quest, as some locations could be in multiple quests (in the MVP, each location is unique to a quest, but we were looking towards future growth of the app). This table contains metadata such as the longitude and latitude of the landmark as well as the distance_threshold in meters to recieve credit for going to that location. Most locations have a distance_threshold of ~300 meters. The `ar_file` column is used to identify if a location has AR enabled, and if so which file to use. The AR files are stored on the device itself as some of files can be rather large (~12 Mb). If the `ar_file` column contains the empty string, then AR is disabled. The `ar_displacement` column contains the information on how far in the "Z" axis the AR model should be placed on the screen. A larger number implies that the model should be placed further away. The `ar_unwrap` column portrays whether the AR model needs to be unwrapped from its scene prior to adding it to the view. Some of the models that we use require it to be unwrapped.
 
 ```sql
 CREATE TABLE locations (
@@ -120,6 +121,8 @@ CREATE TABLE locations (
   description text NOT NULL,
   thumbnail text NOT NULL,
   ar_file text NOT NULL DEFAULT '',
+  ar_displacement decimal NOT NULL DEFAULT 0.0,
+  ar_unwrap boolean NOT NULL DEFAULT false,
   distance_threshold decimal NOT NULL -- stored in meters
 );
 ```
