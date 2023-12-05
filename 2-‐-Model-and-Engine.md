@@ -43,7 +43,7 @@ Below is a high level visualization of our Database architecture for the Scavang
 ### SQL
 
 #### `users`
-The `users` table contains all of the metadata for each of the users in the app. This includes the user id which is used to uniquely identify a user as a member of a team and verify their team membership. This user id field is also used in the rendering of the [leaderboard](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LeaderboardPage.swift#L145C33-L145C47)to uinquely identify a user and the number of points they had. Prior to the implementation of the the multi-player mode, this user ID was also used in `submit_checkpoint` API endpoint to submit a quest for a user.
+The `users` table contains all of the metadata for each of the users in the app. This includes the user id which is used to uniquely identify a user as a member of a team and verify their team membership. This user id field is also used in the rendering of the [leaderboard](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LeaderboardPage.swift#L145C33-L145C47) to uinquely identify a user and the number of points they had. Prior to the implementation of the the multi-player mode, this user ID was also used in `submit_checkpoint` API endpoint to submit a quest for a user.
 
 ```sql
 CREATE TABLE users (
@@ -56,7 +56,7 @@ CREATE TABLE users (
 ```
 
 #### `teams`
-The `teams` table contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible team code that the user must input to join a team in multi player mode. The `code` value is created when the user [accepts](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L295)a quest.
+The `teams` table contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible team code that the user must input to join a team in multi player mode. The `code` value is created when the user [accepts](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L295) a quest.
 
 ```sql
 CREATE TABLE teams (
