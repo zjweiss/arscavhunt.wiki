@@ -10,6 +10,8 @@
 ## Frontend
 
 ### Observable Store
+We maintained an [observable store class ](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ScavengarStore.swift#L11)on the frontend that helped maintain the overall state of the app and reduce any points where there might be multiple views that are referencing the same data. This observable store followed the [singleton](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ScavengarStore.swift#L12) design approach which guaranteed that there is only one version of this object (and that all the data is consistent). Any updates to the state of this object were conducted by helper methods that were a part of this class. The data model for accessing parts of the observable store was to use the quest_id or the location_id (as applicable) to access the information of that quest or location. An example of getting the location data can be seen [here](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ActiveQuestListRow.swift#L27). We passed around the id numbers as a lightweight and uniquely identifiable value for each location/quest.
+
 
 ### Location Verification
 
@@ -20,6 +22,10 @@
 ## Backend
 
 ### Media Storage
+All of the image media is stored on the backend server under the `SERVER_IP/media/*` path, and all of the media files currently stored can be seen [here](https://github.com/zjweiss/arscavhunt/tree/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/media). We created an API endpoint `/postmedia/` to allow developers to [upload images](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L31) to the server. Some of the images were uploaded by SSH, as it is easier to do bulk uploads via SSH rather than the individual post requests. 
+
+This endpoint serves all of the images required to help power the app, and the images are accessible to other (non app) users too. There is no verification that the media request is originating from the app.
+
 
 ### All Available Quests
 
