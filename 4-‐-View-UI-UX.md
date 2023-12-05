@@ -38,9 +38,9 @@ How does the new design solve this pain point?
 ### Quest Details
 Github links: 
 
-``[Active Quest Details Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/ActiveQuestPage.swift)``
+> [Active Quest Details Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/ActiveQuestPage.swift)
 
-``[Quest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)``
+> [Quest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)
 
 Main Pain Point: **Users were confused by which subquests were complete and which ones weren’t**
 
@@ -52,14 +52,13 @@ How does the new design solve this pain point?
 ![FINAL UIUX-5](https://github.com/zjweiss/arscavhunt/assets/70495470/1e7c3dc1-8f27-4c53-a907-a7c0b458f177)
 
 ## Location Info + Verification
-
-### Location Details
 Github Links:
 
-[Subquest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationDetails.swift)
+> [Subquest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationDetails.swift)
 
-[Location Verification Screen](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationVerification.swift)
+> [Location Verification Screen](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationVerification.swift)
 
+### Location Details
 
 
 Main Pain Point: **Text-dense, too much information tied up in sentences**
@@ -79,6 +78,8 @@ How does the new design solve this pain point?
 ![FINAL UIUX-2](https://github.com/zjweiss/arscavhunt/assets/70495470/2a901194-9b4f-4ec9-a65c-7aacdb4bf4ef)
 
 ## Leaderboard + Rewards
+Github Link: [Leaderboard Layout](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LeaderboardPage.swift)
+
 Main Pain Point: **Users found the page overwhelming and didn't like how the reward page was only accessible through the leaderboard**
 
 How does the new design solve this pain point?
