@@ -38,9 +38,9 @@ How does the new design solve this pain point?
 ### Quest Details
 Github links: 
 
-[Active Quest Details Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/ActiveQuestPage.swift)
+``[Active Quest Details Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/ActiveQuestPage.swift)``
 
-[Quest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)
+``[Quest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)``
 
 Main Pain Point: **Users were confused by which subquests were complete and which ones weren’t**
 
