@@ -25,4 +25,4 @@ As used in the labs, included for your convenience below are links to key resour
 
 ## Self Signed Certificate
 
-Our self signed certificate is available for your use. It is titled "selfsigned.crt". 
+Our self signed certificate is available for your use. It is titled `selfsigned.crt` and can be found in the root directory of the GitHub repo. 
