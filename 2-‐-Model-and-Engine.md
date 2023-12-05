@@ -37,13 +37,18 @@ This endpoint serves all of the images required to help power the app, and the i
 
 
 ### Available Quests
-The available quests are returned to the frontend of the server via an API endpoint, and the backend determines which quests a user has active/inactive by looking at the user's user ID and [determining](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L102) which teams they are on and which quests those teams are working on. This data is then simply returned to the frontend.
+The available quests are returned to the frontend of the server via an API endpoint, and the backend determines which quests a user has active/inactive by looking at the user's user ID and [determining](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L102) which teams they are on and which quests those teams are working on. This metadata about the quest as a whole (i.e. not about specific locations in the quest) is then simply returned to the frontend.
 
 ### Accept Quest
-**TODO**
+The backend quest acceptance can handle two different types of quest acceptances. The first type of quest acceptance contains [no body data](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L267) in the `POST` request, and this type of request corresponds to when a user is joining a quest solo and they have not inputted a team code. This request generates a new [UIUD](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L25) to be used as the team code via the [shortUIUD library](https://pypi.org/project/shortuuid/). An entry to the `teams` table is added to add that `team_code` and get an internally used `team_id`. The user is the added to the team by [adding](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L305) an entry to the `team_users` table. Finally, that team is then added to a quest by [adding 5 entries](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L319C29-L319C56) to the `team_quest_locations_status` for each location that the team was randomly assigned.
+
+If the POST request contains a body, the body is then [decoded](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L269) to get the team_code. The only other thing that needs to be done is to add user is the added to the team by [adding](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/server/app/views.py#L305) an entry to the `team_users` table.
+
 
 ### Quest Checkpoint
-**TODO**
+The decision on whether a user has successfully arrived at a location is determined on the frontend of the app. Once the app has successfully verified the users location, it will then [dispatch](https://github.com/zjweiss/arscavhunt/blob/776459ee4e6515b55b261d9f01d75987d6eebbc0/scavengARQuest/scavengARQuest/LocationVerification.swift#L99) a API call to the backend to update the persistent state. 
+
+Once this request arrives on the backend it simply updates the entry in the `team_quest_locations_status` table for that location to have a `status` column of complete.
 
 ### Leaderboard
 **TODO**
