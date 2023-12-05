@@ -2,7 +2,8 @@
 <img src="https://github.com/zjweiss/arscavhunt/assets/70495470/4ce81f05-32b8-4617-b048-313d7a572a67" height="500">
 
 # Engine Architecture
-![Revised engine drawio](https://github.com/zjweiss/arscavhunt/assets/70495470/26e123d9-067e-4cac-bdd0-2ba4a514d77d)
+![Revised engine drawio](https://github.com/zjweiss/arscavhunt/assets/30762323/6375f9fa-f215-4e7b-8a7f-65f73426341a)
+
 
 
 # Design Overview
