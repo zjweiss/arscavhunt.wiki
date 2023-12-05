@@ -35,7 +35,7 @@
 
 
 ### Visualization
-Below is a high level visualization of our Database architecture for the ScavangAR app. This architecture maintains 9 unique PostgreSQL tables that interact with one another to create the real-world representations required to power the ScavangAR app. In the diagram below, you can see which database columns are related to one another. The the SQL section below, 
+Below is a high level visualization of our Database architecture for the ScavangAR app. This architecture maintains 9 unique PostgreSQL tables that interact with one another to create the real-world representations required to power the ScavangAR app. In the diagram below, you can see which database columns are related to one another. The the SQL section below, will describe each of the tables and how they help *power* the ScavangAR **engine**.
 
 ![ScavangAR (2)](https://github.com/zjweiss/arscavhunt/assets/30762323/487b2489-3ffd-43f3-af23-d48ce857b9aa)
 
@@ -43,6 +43,8 @@ Below is a high level visualization of our Database architecture for the Scavang
 ### SQL
 
 #### `users`
+The `users` table contains all of the metadata for each of the users in the app. This includes the user id which is used to uniquely identify a user as a member of a team and verify their team membership. This user id field is also used in the rendering of the leaderboard to uinquely identify a user and the number of points they had. Prior to the implementation of the the multi-player mode, this user ID was also used in `submit_checkpoint` API endpoint to submit a quest for a user.
+
 ```sql
 CREATE TABLE users (
   id serial PRIMARY KEY NOT NULl,
@@ -54,6 +56,8 @@ CREATE TABLE users (
 ```
 
 #### `teams`
+The `teams` database contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible  team code that the user must input to join a team in multi player mode.
+
 ```sql
 CREATE TABLE teams (
   id serial PRIMARY KEY NOT NULL,
@@ -62,6 +66,8 @@ CREATE TABLE teams (
 ```
 
 #### `team_users`
+The `team_users` database
+
 ```sql
 CREATE TABLE team_users (
   team_id int NOT NULL REFERENCES teams(id),
