@@ -25,7 +25,7 @@ Augmented Reality was implemented by [opening](https://github.com/zjweiss/arscav
 ### Leaderboard
 
 ## Backend
-The backend of the server did not perform any powerful computations beyond maintaining an accessible API so that the frontend could access the database. All of the API endpoints merely returned data from the database without any meaningful additional computations.
+The backend of the server did not perform any powerful computations beyond maintaining an accessible API so that the frontend could access the database. All of the API endpoints merely returned data from the database without any meaningful additional computations. Below, we will discuss some of the more notable parts of the backend engine.
 
 
 ### Media Storage
