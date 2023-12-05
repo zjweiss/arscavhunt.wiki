@@ -92,6 +92,8 @@ CREATE TABLE quests (
 ```
 
 #### `locations`
+The `locations` table contains all of the metadata and information for a specific location. An entry in the locations table is not linked with a particular quest, as some locations could be in multiple quests (in the MVP, each location is unique to a quest, but we were looking towards future growth of the app). This table contains metadata such as the longitude and latitude of the landmark as well as the distance_threshold in meters to recieve credit for going to that location. Most locations have a distance_threshold of ~300 meters. The `ar_file` column is used to identify if a location has AR enabled, and if so which file to use. The AR files are stored on the device itself as some of files can be rather large (~12 mB). If the `ar_file` column contains the empty string, then AR is disabled.
+
 ```sql
 CREATE TABLE locations (
   id serial PRIMARY KEY,
@@ -101,7 +103,7 @@ CREATE TABLE locations (
   description text NOT NULL,
   thumbnail text NOT NULL,
   ar_file text NOT NULL DEFAULT '',
-  distance_threshold decimal NOT NULL -- meters
+  distance_threshold decimal NOT NULL -- stored in meters
 );
 ```
 
