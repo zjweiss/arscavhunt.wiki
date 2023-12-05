@@ -108,6 +108,8 @@ CREATE TABLE locations (
 ```
 
 #### `quest_locations`
+The `quest_locations` table is the table that maps a particular location/`location_id` and adds it to a quest. It also specifies how many points a location is worth. Each quest has between 6-15 locations, but only a subset are returned for each team.
+
 ```sql
 CREATE TABLE quest_locations (
   quest_id int NOT NULL REFERENCES quests(id),
@@ -119,6 +121,8 @@ CREATE TABLE quest_locations (
 ```
 
 #### `team_quest_locations_status`
+The `team_quest_locations_status` table is crucial to a lot of the "business logic" of the app. This table maintains the "state" of each teams status on a quest. When a user submits a checkpoint, it will update this table to reflect that they have successfully visited that location. This table is also used on the active quest details page to display which locations have been completed, as well as, on the leaderboard page to calculate a user's score.
+
 ```sql
 CREATE TABLE team_quest_locations_status (
   team_id int NOT NULL REFERENCES teams(id),
