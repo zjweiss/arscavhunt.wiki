@@ -14,6 +14,8 @@ We maintained an [observable store class ](https://github.com/zjweiss/arscavhunt
 
 
 ### Location Verification
+Location verification was 
+
 
 ### Augmented Reality
 
