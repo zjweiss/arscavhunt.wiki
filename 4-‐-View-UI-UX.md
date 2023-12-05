@@ -36,7 +36,9 @@ How does the new design solve this pain point?
 * Move notifications to the top, and added an indicator to softly indicate to the user that events have occurred during their inactivity.
 
 ### Quest Details
-Github link: [Quest Detail Page Layout](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)
+Github links: 
+[Active Quest Details Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/ActiveQuestPage.swift)
+[Quest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/QuestDetailPage.swift)
 
 Main Pain Point: **Users were confused by which subquests were complete and which ones weren’t**
 
@@ -50,7 +52,11 @@ How does the new design solve this pain point?
 ## Location Info + Verification
 
 ### Location Details
-Github Link: 
+Github Links:
+[Subquest Detail Page](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationDetails.swift)
+[Location Verification Screen](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LocationVerification.swift)
+
+
 
 Main Pain Point: **Text-dense, too much information tied up in sentences**
 
