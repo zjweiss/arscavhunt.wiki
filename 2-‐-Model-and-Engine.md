@@ -14,7 +14,7 @@ We maintained an [observable store class ](https://github.com/zjweiss/arscavhunt
 
 
 ### Location Verification
-Location verification was 
+Location verification was implemented by [tracking](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LocationVerification.swift#L214) the users location while they were on the location verification page. The app took in a [constant stream](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LocManager.swift#L40) of live updates, and when the user pressed the "verify" button their most recent location was stored and the distance in meters between the sets of coordinates was [computed](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/geodata.swift#L20) if the distance was less than the required threshold, then we deemed their location valid.
 
 
 ### Augmented Reality
