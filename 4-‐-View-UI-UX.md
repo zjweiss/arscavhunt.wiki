@@ -26,6 +26,7 @@ Below, we will dive in deeper on each of the main areas of the app and focus on 
 ## Quest Management
 
 ### Homepage
+Github link: [Home Page Layout](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/HomePage.swift)
 Main Pain Point: **Users struggled with finding and selecting quests.**
 
 How does the new design solve this pain point?
