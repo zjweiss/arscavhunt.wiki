@@ -23,6 +23,7 @@ The Augmented Reality engine was powered by Apple's [ARKit](https://developer.ap
 Augmented Reality was implemented by [opening](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L27) the `.scn` file whose filename was passed to the frontend by the server. We would then [extract](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L28) the model itself from the larger scene, and [anchor](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L54) it to a particular spot on the screen. Each model was given a different anchor point, as each model was a different size and should be anchored appropriately (so that it looked "right").
 
 ### Leaderboard
+**TODO**
 
 ## Backend
 The backend of the server did not perform any powerful computations beyond maintaining an accessible API so that the frontend could access the database. All of the API endpoints merely returned data from the database without any meaningful additional computations. Below, we will discuss some of the more notable parts of the backend engine.
@@ -35,13 +36,16 @@ This endpoint serves all of the images required to help power the app, and the i
 
 
 ### All Available Quests
+**TODO**
 
 ### Accept Quest
+**TODO**
 
 ### Quest Checkpoint
+**TODO**
 
 ### Leaderboard
-
+**TODO**
 
 
 # Database Schemas
