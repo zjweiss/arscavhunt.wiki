@@ -5,7 +5,11 @@
 **ARKIT IS THE OLDER AR LIBRARY CREATED BY APPLE, BUT WE CHOSE TO GO WITH THIS LIBRARY RATHER THAN THE NEWER REALITY KIT LIBRARY, AS IT WAS EASIER TO GET SET UP AND REALITY KIT IS NOT BEING DISTRIBUTED WITH XCODE 15**
 
 
-**FOR THE BACKEND... YOU MUST FOLLOW THE EECS 441 TUTORIALS, BUT YOU SHOULD ALSO INSTALL THE FOLLOWING PYTHON LIBRARIES:**
+**Backend**
+
+Follow the ['Chatter Lab'](https://eecs441.eecs.umich.edu/asns/chatter) in order to set up an AWS server for your backend server.
+The rest of the backend setup follows from the ['Sigin Lab'](https://eecs441.eecs.umich.edu/asns/signin), ['Images Lab']('https://eecs441.eecs.umich.edu/asns/images'), and ['Maps Lab'](https://eecs441.eecs.umich.edu/asns/maps). The only two exceptions are these two libraries that you must install as follows:   
+
 * [`shortuuid`](https://pypi.org/project/shortuuid/)
 * [`simplejson`](https://pypi.org/project/simplejson/)
 
