@@ -52,7 +52,7 @@ The decision on whether a user has successfully arrived at a location is determi
 Once this request arrives on the backend it simply updates the entry in the `team_quest_locations_status` table for that location to have a `status` column of complete.
 
 ### Leaderboard
-**TODO**
+The leaderboard is powered on the backend by the `/quests/` API endpoint. This endpoint returns a list of all the users in sorted order by the total number of points that they have. It determines the [number of points](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L63) that they have by `SUM`ing up all the locations that they have a status of complete on, and adding the correct number of points for that location. It then orders all of the users by the number of points they have and computes the ranking (ie 1st place, 2nd place, etc...) on the backend using Postgres's [`dense_rank`](https://www.postgresql.org/docs/current/functions-window.html) method.
 
 
 # Database Schemas
