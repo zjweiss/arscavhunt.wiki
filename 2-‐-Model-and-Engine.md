@@ -43,7 +43,7 @@ Below is a high level visualization of our Database architecture for the Scavang
 ### SQL
 
 #### `users`
-The `users` table contains all of the metadata for each of the users in the app. This includes the user id which is used to uniquely identify a user as a member of a team and verify their team membership. This user id field is also used in the rendering of the leaderboard to uinquely identify a user and the number of points they had. Prior to the implementation of the the multi-player mode, this user ID was also used in `submit_checkpoint` API endpoint to submit a quest for a user.
+The `users` table contains all of the metadata for each of the users in the app. This includes the user id which is used to uniquely identify a user as a member of a team and verify their team membership. This user id field is also used in the rendering of the [leaderboard](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/LeaderboardPage.swift#L145C33-L145C47)to uinquely identify a user and the number of points they had. Prior to the implementation of the the multi-player mode, this user ID was also used in `submit_checkpoint` API endpoint to submit a quest for a user.
 
 ```sql
 CREATE TABLE users (
@@ -56,7 +56,7 @@ CREATE TABLE users (
 ```
 
 #### `teams`
-The `teams` table contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible  team code that the user must input to join a team in multi player mode.
+The `teams` table contains the identifying metadata about each of the teams. The `id` primary key is the value that is used to represent the team internally while the `code` is the externally accessible team code that the user must input to join a team in multi player mode. The `code` value is created when the user [accepts](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L295)a quest.
 
 ```sql
 CREATE TABLE teams (
@@ -66,7 +66,7 @@ CREATE TABLE teams (
 ```
 
 #### `team_users`
-The `team_users` table maintains the mapping of which users are on a particular team. If users with id 1 and 3 are on `team_id` 441, then there will be two rows with team_id 441.
+The `team_users` table maintains the mapping of which users are on a particular team. If users with id 1 and 3 are on `team_id` 441, then there will be two rows with team_id 441. If a user joins an existing team, then an entry wills simply [be added](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L279) to this table for the new member.
 
 ```sql
 CREATE TABLE team_users (
@@ -92,7 +92,7 @@ CREATE TABLE quests (
 ```
 
 #### `locations`
-The `locations` table contains all of the metadata and information for a specific location. An entry in the locations table is not linked with a particular quest, as some locations could be in multiple quests (in the MVP, each location is unique to a quest, but we were looking towards future growth of the app). This table contains metadata such as the longitude and latitude of the landmark as well as the distance_threshold in meters to recieve credit for going to that location. Most locations have a distance_threshold of ~300 meters. The `ar_file` column is used to identify if a location has AR enabled, and if so which file to use. The AR files are stored on the device itself as some of files can be rather large (~12 mB). If the `ar_file` column contains the empty string, then AR is disabled.
+The `locations` table contains all of the metadata and information for a specific location. An entry in the locations table is not linked with a particular quest, as some locations could be in multiple quests (in the MVP, each location is unique to a quest, but we were looking towards future growth of the app). This table contains metadata such as the longitude and latitude of the landmark as well as the distance_threshold in meters to recieve credit for going to that location. Most locations have a distance_threshold of ~300 meters. The `ar_file` column is used to identify if a location has AR enabled, and if so which file to use. The AR files are stored on the device itself as some of files can be rather large (~12 Mb). If the `ar_file` column contains the empty string, then AR is disabled.
 
 ```sql
 CREATE TABLE locations (
@@ -121,7 +121,7 @@ CREATE TABLE quest_locations (
 ```
 
 #### `team_quest_locations_status`
-The `team_quest_locations_status` table is crucial to a lot of the "business logic" of the app. This table maintains the "state" of each teams status on a quest. When a user submits a checkpoint, it will update this table to reflect that they have successfully visited that location. This table is also used on the active quest details page to display which locations have been completed, as well as, on the leaderboard page to calculate a user's score.
+The `team_quest_locations_status` table is crucial to a lot of the "business logic" of the app. This table maintains the "state" of each teams status on a quest. When a user submits a checkpoint, it will [update](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L244) this table to reflect that they have successfully visited that location. This table is also used on the active quest details page to display which locations have been completed, as well as, on the leaderboard page to [calculate ](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L67)a user's score.
 
 ```sql
 CREATE TABLE team_quest_locations_status (
