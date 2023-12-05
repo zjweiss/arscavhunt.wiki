@@ -18,10 +18,15 @@ Location verification was implemented by [tracking](https://github.com/zjweiss/a
 
 
 ### Augmented Reality
+The Augmented Reality engine was powered by Apple's [ARKit](https://developer.apple.com/augmented-reality/) library partially for compatibility reasons but also because it better provided the features that we were looking for. Apple's newer [RealityKit](https://developer.apple.com/augmented-reality/realitykit/) API provides more advanced features, however, there were two downsides that made us choose ARKit. The first downside was that RealityKit was not being shipped with Xcode 15, and you needed a special Apple developer account to be eligible to download it. The second downside was that RealityKit requires `.usdz` files which are a proprietary filetype by Pixar/Apple, and these files are harder to work with/create.
+
+Augmented Reality was implemented by [opening](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L27) the `.scn` file whose filename was passed to the frontend by the server. We would then [extract](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L28) the model itself from the larger scene, and [anchor](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/scavengARQuest/scavengARQuest/ARDelegate.swift#L54) it to a particular spot on the screen. Each model was given a different anchor point, as each model was a different size and should be anchored appropriately (so that it looked "right").
 
 ### Leaderboard
 
 ## Backend
+The backend of the server did not perform any powerful computations beyond maintaining an accessible API so that the frontend could access the database. All of the API endpoints merely returned data from the database without any meaningful additional computations.
+
 
 ### Media Storage
 All of the image media is stored on the backend server under the `SERVER_IP/media/*` path, and all of the media files currently stored can be seen [here](https://github.com/zjweiss/arscavhunt/tree/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/media). We created an API endpoint `/postmedia/` to allow developers to [upload images](https://github.com/zjweiss/arscavhunt/blob/bf22a9672b778522896c3ed89d09968c9e0d3a3f/server/app/views.py#L31) to the server. Some of the images were uploaded by SSH, as it is easier to do bulk uploads via SSH rather than the individual post requests. 
