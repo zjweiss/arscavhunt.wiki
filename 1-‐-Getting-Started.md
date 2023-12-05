@@ -1,18 +1,13 @@
+It is recommended that you set up your own server as indicated in the Backend section. This will lead to you have a different IP address than us so you will have to replace instances of OUR_SERVER_IP with your own server Ip
+
 # 3rd-party tools, libraries, SDKs, APIs 
-
-
-**NOTES FROM ZACH... THERE IS NOTHING SPECIAL THAT YOU NEED TO INSTALL ON THE FRONTEND.... ARKIT AND MAPKIT COME INSTALLED WITH XCODE**
-**ARKIT IS THE OLDER AR LIBRARY CREATED BY APPLE, BUT WE CHOSE TO GO WITH THIS LIBRARY RATHER THAN THE NEWER REALITY KIT LIBRARY, AS IT WAS EASIER TO GET SET UP AND REALITY KIT IS NOT BEING DISTRIBUTED WITH XCODE 15**
-
-
-**Backend**
 
 
 ADD NOTE ABOUT SELF SIGNED CERT
 
 
 ## Frontend
-There is nothing additional required to install on the frontend as ARKit and MapKit (linked below) are included with Xcode. Note that ARKit and MapKit are used instead of RealityKit despite it being the older library since RealityKit is not distributed with Xcode 15. Additionally, you will find, like us, that setting up your frontend with ARKit and MapKit is far more intuitive.
+There is nothing additional required to install on the frontend as ARKit and MapKit (linked below) are included with Xcode. Note that ARKit and MapKit are used instead of RealityKit despite them being the older libraries since RealityKit is not distributed with XCode 15. Additionally, you will find, like us, that setting up your frontend with ARKit and MapKit is far more intuitive.
 
 - [Apple ARKit](https://developer.apple.com/documentation/arkit)
 - [Apple MapKit](https://developer.apple.com/documentation/mapkit/)
@@ -31,3 +26,7 @@ As used in the labs, included for your convenience below are links to key resour
 - [Django](https://www.djangoproject.com/)
 - [Gunicorn](https://gunicorn.org/) 
 - [Nginx](https://nginx.org/en/)
+
+##Self Signed Certificate
+
+Our self signed certificate is available for your use. It is titled "selfsigned.crt". 
