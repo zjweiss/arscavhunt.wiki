@@ -99,6 +99,8 @@ How does the new design solve this pain point?
 ![FINAL UIUX-6](https://github.com/zjweiss/arscavhunt/assets/70495470/1ee9f7f3-c153-4d17-aed8-daed1c22241c)
 
 ## Login Page
+Github Links: [Login Layout](https://github.com/zjweiss/arscavhunt/blob/main/scavengARQuest/scavengARQuest/LoginView.swift)
+
 As logging into ScavengAR Quest is not one of the core features of this app (but it is crucial to complete other operations), we implemented a basic "login" screen (seen below) that allows users to login just by inputting their username.
 
 <img src="https://github.com/zjweiss/arscavhunt/assets/70495470/8e8a7f93-d0bc-4360-8320-3e98a667f04c)" width="200">
