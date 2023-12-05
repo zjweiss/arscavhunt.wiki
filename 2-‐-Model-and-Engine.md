@@ -33,6 +33,13 @@
 
 # Database Schemas
 
+
+### Visualization
+Below is a high level visualization of our Database architecture for the ScavangAR app. This architecture maintains 9 unique PostgreSQL tables that interact with one another to create the real-world representations required to power the ScavangAR app. In the diagram below, you can see which database columns are related to one another. The the SQL section below, 
+
+![ScavangAR (2)](https://github.com/zjweiss/arscavhunt/assets/30762323/487b2489-3ffd-43f3-af23-d48ce857b9aa)
+
+
 ### SQL
 
 #### `users`
@@ -130,7 +137,3 @@ CREATE TABLE location_tag (
   PRIMARY KEY (location_id, tag_id)
 );
 ```
-
-### Visualization
-
-![ScavangAR (2)](https://github.com/zjweiss/arscavhunt/assets/30762323/487b2489-3ffd-43f3-af23-d48ce857b9aa)
