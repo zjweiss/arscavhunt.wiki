@@ -83,4 +83,6 @@ Code | Description
 }
 ```
 
+### [`GET /users/<user_id>/quests`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L84-L139)
+
 ## Frontend APIs
