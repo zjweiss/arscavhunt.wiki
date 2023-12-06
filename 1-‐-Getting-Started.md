@@ -3,7 +3,7 @@ It is recommended that you set up your own server as indicated in the ['Backend'
 # 3rd-party tools, libraries, SDKs, APIs 
 
 ## Frontend
-There is nothing additional required to install on the frontend as ARKit and MapKit (linked below) are included with Xcode. Note that ARKit and MapKit are used instead of RealityKit despite them being the older libraries since RealityKit is not distributed with XCode 15. Additionally, you will find, like us, that setting up your frontend with ARKit and MapKit is far more intuitive.
+There is nothing additional required to install on the frontend as ARKit and MapKit (linked below) are included with Xcode. Note that ARKit and MapKit are used instead of RealityKit despite them being the older libraries since RealityKit is not distributed with XCode 15, unless you have a developer's license. Additionally, you will find, like us, that setting up your frontend with ARKit and MapKit is far more intuitive.
 
 - [Apple ARKit](https://developer.apple.com/documentation/arkit)
 - [Apple MapKit](https://developer.apple.com/documentation/mapkit/)
