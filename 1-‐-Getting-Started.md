@@ -22,7 +22,8 @@ As used in the labs, included for your convenience below are links to key resour
 - [Gunicorn](https://gunicorn.org/) 
 - [Nginx](https://nginx.org/en/)
 
-##
+## Database
+
 Once you have the server and Postgres set up, you can find the scripts to initialize the database at the file path `db/seed.sql`.
 
 ## Self Signed Certificate
