@@ -8,7 +8,6 @@ These endpoints update and retrieve data from our Users database. The Users API 
 
 ### `GET /users/`
 ```
-GET /users/ ✅
 
 Returns all the users and their respective points
 
@@ -42,6 +41,46 @@ Example response:
 ```
 
 ### `GET /users/<user_id>/quests`
+
+```
+Returns all the quests that the user has accepted
+Returns all quests also available to the user
+
+Example request:
+curl https://3.142.74.134/users/1/quests/ --insecure 
+
+Example response:
+200
+{
+	“data”: [
+		{
+"quest_id": 1, 
+"quest_name": "Campus Study Spots", 
+"quest_thumbnail": "", 
+"quest_description": "", 
+"quest_rating": "4.8", 
+"estimated_time": "5400", 
+"incomplete": 6, 
+"complete": 1, 
+"quest_status": "active"
+},
+{
+"quest_id": 2,
+"quest_name": "Campus Art & Murals",
+"quest_thumbnail": "",
+"quest_description": "",
+"quest_rating": "4.0", 
+"estimated_time": "3000",
+"incomplete": 4, 
+"complete": 0,
+"quest_status": "inactive"
+}
+]
+}
+
+404 - if no user with user_id exists
+
+```
 
 ### `GET /users/<user_id>/quests/<quest_id>`
 
