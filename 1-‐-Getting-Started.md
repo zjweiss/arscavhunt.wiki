@@ -1,4 +1,4 @@
-It is recommended that you set up your own server as indicated in the Backend section. This will lead to you have a different IP address than us so you will have to replace instances of OUR_SERVER_IP with your own server Ip
+It is recommended that you set up your own server as indicated in the ['Backend'](https://github.com/zjweiss/arscavhunt/wiki/1-%E2%80%90-Getting-Started#backend) section. Doing this means that your server will be hosted on a different IP address so you will have to replace instances of 3.142.74.134 (our server IP) with your own server IP across our frontend files.
 
 # 3rd-party tools, libraries, SDKs, APIs 
 
@@ -25,4 +25,4 @@ As used in the labs, included for your convenience below are links to key resour
 
 ## Self Signed Certificate
 
-Our self signed certificate is available for your use. It is titled `selfsigned.crt` and can be found in the root directory of the GitHub repo. 
+Our self signed certificate is available for your use. It is titled `selfsigned.crt` and can be found in the root directory of the GitHub repo. However, this will not be of much use as you will have your own server IP and thus will need to make a new one according to the instructions detailed in the ['Chatter Lab'](https://eecs441.eecs.umich.edu/asns/chatter). Then you can replace our self signed certificate with yours and use as appropriate
