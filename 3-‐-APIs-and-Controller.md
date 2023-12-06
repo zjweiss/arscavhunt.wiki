@@ -216,6 +216,7 @@ Key | Description | Type
 `username` | name to identify user | `string`
 
 
+
 #### Response Code
 Code | Description
 -- | --
@@ -226,7 +227,15 @@ Code | Description
 ```js
 
 {
-   "team_code":"cjcrjl"
+   "status":"validUser",
+   "user":[
+      1,
+      "Janice",
+      "Liu",
+      "janliu",
+      "https://3.142.74.134/media/users/1.jpg",
+      "50"
+   ]
 }
 
 ```
