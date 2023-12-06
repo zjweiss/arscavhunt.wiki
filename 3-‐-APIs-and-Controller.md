@@ -45,7 +45,7 @@ Code | Description
 }
 ```
 
-### `GET /teams/<team_id>`
+### [`GET /teams/<team_id>`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L329-L362)
 <Description Here>
 
 #### Request Parameters
