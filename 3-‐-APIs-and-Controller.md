@@ -119,10 +119,12 @@ Key | Description | Type
 -- | -- | --
  | | |
 
-#### Body
+#### Request Body - `form-data`
 Key | Description | Type
 -- | -- | --
 filename | TODO | `string` |
 iamge | TODO | `file object` |
+
+#### Returns
 
 ## Frontend APIs
