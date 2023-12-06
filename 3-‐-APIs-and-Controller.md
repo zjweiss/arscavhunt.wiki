@@ -210,3 +210,33 @@ Example response:
 404 - Not found (team_id does not exist)
 
 ```
+
+### `GET /teams/<team_id>`
+
+```
+Returns all users that are part of a team (using invite code)
+This will be useful for user avatars!
+
+Example response:
+200
+{
+  "data": [
+    {
+      "id": 1,
+      "first_name": "Janice",
+      "last_name": "Liu",
+      "username": "janliu",
+	“avatar_url”: “https://3.142.74.134/media/users/1.jpg”
+    },
+    {
+      "id": 2,
+      "first_name": "Rohan",
+      "last_name": "Nagavardhan",
+      "username": "rnagavar"
+    }
+  ]
+}
+
+400 - team_id not provided
+404 - team_id doesn’t exist
+```
