@@ -29,6 +29,7 @@ Code | Description
             "first_name": "Janice",
             "last_name": "Liu",
             "username": "jliu",
+            "avatar_url": "https://<IP_ADDRESS>/media/users/1.jpg"
             "total_points": "50",
             "ranking": 1
         },
@@ -38,6 +39,7 @@ Code | Description
             "first_name": "Zach",
             "last_name": "Weiss",
             "username": "zjweiss",
+            "avatar_url": "https://<IP_ADDRESS>/media/users/4.jpg",
             "total_points": "0",
             "ranking": 2
         },
@@ -73,7 +75,7 @@ Code | Description
             "first_name": "Janice",
             "last_name": "Liu",
             "username": "janliu",
-            "avatar_url": "https://<IP_ADDRESS/media/users/1.jpg"
+            "avatar_url": "https://<IP_ADDRESS>/media/users/1.jpg"
         },
         ...
         {
@@ -81,7 +83,7 @@ Code | Description
             "first_name": "Rohan",
             "last_name": "Nagavardhan",
             "username": "rnagavar",
-"avatar_url": "https://<IP_ADDRESS/media/users/2.jpg"
+            "avatar_url": "https://<IP_ADDRESS>/media/users/2.jpg"
         }
     ]
 }
