@@ -241,11 +241,39 @@ Code | Description
 
 ### [`POST /users/<user_id>/quests/<quest_id>/accept`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L260-L326)
 
+The API endpoint is designed to enable a user to accept a quest individually or optionally with a friend by providing a team code. The function extracts the user ID and quest ID from the request parameters and if a team code is provided, the function verifies the existence of the team using the given code. If the team exists, the user is added to the team by inserting a record into the team_users table.
+
+If only the `user_id` and `quest_id` are provided, the function generates an invite code and then proceeds to register a new team in the teams table with the generated code. The initiating user is added to the team through an entry in the `team_users` table.
+
+Furthermore, the function adds a random selection of subquests (limiting to 5) associated with the accepted quest to the `team_quest_locations_status` table, linking them to the newly formed team.
+
+#### Request Parameters
+Key | Description | Type
+-- | -- | --
+`user_id` | unique ID to identify user | `int`
+`quest_id` | unique ID to identify quest | `int`
+`team_id` (optional) | unique identifier for a team | `string` |
+
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
+ `400` | Bad Request (`quest_id`, or `user_id` not provided)|
+ `404` | Not Found (`team_code` doesn't exist)
+
+### Result 
+```js
+{
+   "team_code":"cjcrjl"
+}
+```
+
 ***
 
 ### [`POST /teams/<team_code>/quests/<quest_id>/locations/<location_id>/submit_checkpoint`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L230-L257)
 
-The API endpoint is designed to check if a `quest_id` and `location_id` are provided and if so query the database (from the `teams` table) to verify the existence of the team using the given team_code. If the team is found, the function proceeds to update the team's quest status for the specified quest and location, marking it as 'complete' in the `team_quest_locations_status` table. 
+The API endpoint is designed to check if a `quest_id` and `location_id` are provided and if so query the database (from the `teams` table) to verify the existence of the team using the given `team_code`. If the team is found, the function proceeds to update the team's quest status for the specified quest and location, marking it as 'complete' in the `team_quest_locations_status` table. 
 
 #### Request Parameters
 Key | Description | Type
@@ -259,7 +287,7 @@ Code | Description
 -- | --
  `200` | Success | 
  `400` | Bad Request (`team_code`, `quest_id`, or `location_id` not provided)|
- `404` | Not Found `team_code` doesn't exist
+ `404` | Not Found (`team_code` doesn't exist)
 
 ***
 
