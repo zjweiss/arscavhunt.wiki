@@ -84,8 +84,6 @@ Example response:
 
 ### `GET /users/<user_id>/quests/<quest_id>`
 ```
-GET /users/<user_id>/quests/<quest_id> ✅
-
 
 Returns all the specific details of the quest that a user has accepted
 Each subquest, its completion status, geodata, and other info (see below)
@@ -129,7 +127,7 @@ Example response:
 	"tags": "Central Campus,CSE"
 	"team_code": "cjcrjl"
 }
-]
+	]
 }
 
 404 - if user (user_id) hasn’t accepted the quest (quest_id)
@@ -139,6 +137,76 @@ Example response:
 
 ### `POST /login/`
 
+```
+
+Validates that the username is in the database in some capacity
+Returns all user information (i.e. user_id, name, points, username)
+
+Example request:
+curl -X POST -d ‘{ “username”: “jliu”}’ https://3.142.74.134/login --insecure
+
+Example response:
+
+
+200
+{
+	status: “validUser”,
+	user: [
+    1,
+    "Janice",
+    "Liu",
+    "janliu",
+    "https://3.142.74.134/media/users/1.jpg",
+    "50"
+	      ]
+}
+
+404
+{
+	status: “noUser”,
+	user: nil/null
+}
+
+```
+
 ### `POST /users/<user_id>/quests/<quest_id>/accept`
+```
+The locations in a quest are added to the users_quest_locations_status table with status ‘active’ (needs to be complete)
+The team_id field will either be the team_id of the team that they are joining, or the team_id to invite players to their game
+
+Example request:
+curl -X POST https://3.142.74.134/users/1/quests/2/locations/3/submit_checkpoint --insecure
+
+Example JSON Payload (optional):
+{
+	team_code: “cjcrjl”
+}
+
+Example response:
+200 - Ok
+
+{
+	team_code: “cjcrjl”
+}
+
+
+400 - Bad Request (user_id or quest_id, not provided)
+404 - Not found (The team code provided in the JSON body doesn’t exist)
+
+```
 
 ### `POST /users/<user_id>/quests/<quest_id>/locations/<location_id>/submit_checkpoint`
+
+```
+Marks that a location is complete
+Allocates the required points for the user
+
+Example request:
+curl -X POST https://3.142.74.134/teams/crxfg/quests/2/locations/3/submit_checkpoint --insecure
+
+Example response:
+200 - Ok
+400 - Bad Request (team_code, quest_id, or location_id not provided)
+404 - Not found (team_id does not exist)
+
+```
