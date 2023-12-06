@@ -22,6 +22,9 @@ As used in the labs, included for your convenience below are links to key resour
 - [Gunicorn](https://gunicorn.org/) 
 - [Nginx](https://nginx.org/en/)
 
+##
+Once you have the server and Postgres set up, you can find the scripts to initialize the database at the file path `db/seed.sql`.
+
 ## Self Signed Certificate
 
 Our self signed certificate is available for your use. It is titled `selfsigned.crt` and can be found in the root directory of the GitHub repo. However, this will not be of much use as you will have your own server IP and thus will need to make a new one according to the instructions detailed in the ['Chatter Lab'](https://eecs441.eecs.umich.edu/asns/chatter). Then you can replace our self signed certificate with yours and use as appropriate.
