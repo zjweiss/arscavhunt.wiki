@@ -1,6 +1,6 @@
 # Overview
 
-We will be maintaining a backend engine that will be hosted on AWS EC2. This backend will facilitate communication between our app and PostgreSQL database. Following the REST protocol, below are the various endpoints exposed to our SwiftUI client: 
+We will be maintaining a backend engine that will be hosted on AWS EC2. This backend will facilitate communication between our app and PostgreSQL database. Following the REST protocol, below are the various endpoints exposed to our SwiftUI client.
 
 ## Backend APIs
 
@@ -113,5 +113,16 @@ Code | Description
 ***
 
 ### [`POST /postmedia/`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L31-L46)
+
+#### Request Parameters
+Key | Description | Type
+-- | -- | --
+ | | |
+
+#### Body
+Key | Description | Type
+-- | -- | --
+filename | TODO | `string` |
+iamge | TODO | `file object` |
 
 ## Frontend APIs
