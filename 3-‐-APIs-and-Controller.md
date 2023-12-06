@@ -206,7 +206,7 @@ Code | Description
 
 ### [`POST /login/`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L188-L226)
 
-The API endpoint is designed to check if a username exists and if so query the database (from the `users` table) to retrieve user information, including user ID, first name, last name, username, avatar URL, and accumulated points from completed quests.
+The API endpoint is designed to check if a username exists and if so query the database (from the `users` table) to retrieve user information, including `user_id`, first name, last name, username, avatar URL, and accumulated points from completed quests.
 
 The function utilizes common table expressions (CTEs) to organize the SQL queries efficiently. If a matching user is found, the function returns a JSON response indicating a valid user status along with the user's details.  
 
@@ -241,7 +241,7 @@ Code | Description
 
 ### [`POST /users/<user_id>/quests/<quest_id>/accept`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L260-L326)
 
-The API endpoint is designed to enable a user to accept a quest individually or optionally with a friend by providing a team code. The function extracts the user ID and quest ID from the request parameters and if a team code is provided, the function verifies the existence of the team using the given code. If the team exists, the user is added to the team by inserting a record into the team_users table.
+The API endpoint is designed to enable a user to accept a quest individually or optionally with a friend by providing a team code. The function extracts the `user_id` and `quest_id` from the request parameters and if a team code is provided, the function verifies the existence of the team using the given code. If the team exists, the user is added to the team by inserting a record into the team_users table.
 
 If only the `user_id` and `quest_id` are provided, the function generates an invite code and then proceeds to register a new team in the teams table with the generated code. The initiating user is added to the team through an entry in the `team_users` table.
 
