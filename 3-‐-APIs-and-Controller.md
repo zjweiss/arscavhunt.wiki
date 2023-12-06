@@ -215,8 +215,6 @@ Key | Description | Type
 -- | -- | --
 `username` | name to identify user | `string`
 
-
-
 #### Response Code
 Code | Description
 -- | --
@@ -246,6 +244,22 @@ Code | Description
 ***
 
 ### [`POST /teams/<team_code>/quests/<quest_id>/locations/<location_id>/submit_checkpoint`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L230-L257)
+
+The API endpoint is designed to check if a `quest_id` and `location_id` are provided and if so query the database (from the `teams` table) to verify the existence of the team using the given team_code. If the team is found, the function proceeds to update the team's quest status for the specified quest and location, marking it as 'complete' in the `team_quest_locations_status` table. 
+
+#### Request Parameters
+Key | Description | Type
+-- | -- | --
+`quest_id` | unique id to identify a quest | `int`
+`location` | unique id to identify a location | `int`
+`team_code` | code to identify a team| `string`
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
+ `400` | Bad Request (`team_code`, `quest_id`, or `location_id` not provided)|
+ `404` | Not Found `team_code` doesn't exist
 
 ***
 
