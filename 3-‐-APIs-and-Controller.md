@@ -60,7 +60,7 @@ Code | Description
  `404` | `team_id` doesn't exist |
 
 #### Returns
-```json
+```js
 {
     "data": [
         {
@@ -70,6 +70,7 @@ Code | Description
             "username": "janliu",
             "avatar_url": "https://3.142.74.134/media/users/1.jpg"
         },
+        ...
         {
             "id": 2,
             "first_name": "Rohan",
