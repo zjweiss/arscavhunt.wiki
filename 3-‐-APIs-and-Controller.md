@@ -73,7 +73,7 @@ Code | Description
             "first_name": "Janice",
             "last_name": "Liu",
             "username": "janliu",
-            "avatar_url": "https://3.142.74.134/media/users/1.jpg"
+            "avatar_url": "https://<IP_ADDRESS/media/users/1.jpg"
         },
         ...
         {
@@ -81,7 +81,7 @@ Code | Description
             "first_name": "Rohan",
             "last_name": "Nagavardhan",
             "username": "rnagavar",
-"avatar_url": "https://3.142.74.134/media/users/2.jpg"
+"avatar_url": "https://<IP_ADDRESS/media/users/2.jpg"
         }
     ]
 }
@@ -93,11 +93,11 @@ Code | Description
 
 ### [`GET /users/<user_id>/quests`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L84-L139)
 
-The API endpoint is designed to query the database (from the `quests` table) to create two sets of quests: active quests that the user is currently engaged in and other quests that the user has not yet participated in.
+The API endpoint is designed to query the database (from the `quests` table) to create two sets of quests: "active quests" and "other quests" which represent quests that the user is currently participating in and quests that the user can participate in, respectively.
 
-The first set, active_quests, includes details such as quest ID, name, thumbnail, description, rating, estimated time, and completion status (incomplete and complete). The second set, other_quests, contains quests that are available but not currently active for the user.
+Both sets include details such as quest ID, name, thumbnail, description, rating, estimated time, and completion status (active and complete).
 
-The final result combines both sets, tagging each quest with its status as either 'active' or 'inactive'. The function returns a JSON response containing the quest feed data for the specified user. If there are no relevant rows, it does not return a response.
+The final result combines both sets, tagging each quest with its status as either 'active' or 'inactive' to be displayed on the Home tab of our SwiftUI client.
 
 #### Request Parameters
 Key | Description | Type
@@ -115,26 +115,27 @@ Code | Description
 {
    "data":[
       {
-         "quest_id":1,
-         "quest_name":"Campus Study Spots",
-         "quest_thumbnail":"",
-         "quest_description":"",
-         "quest_rating":"4.8",
-         "estimated_time":"5400",
-         "incomplete":6,
-         "complete":1,
-         "quest_status":"active"
+         "quest_id": 1,
+         "quest_name": "Campus Study Spots",
+         "quest_thumbnail": "...",
+         "quest_description": "...",
+         "quest_rating": "4.8",
+         "estimated_time": "5400",
+         "incomplete": 4,
+         "complete": 1,
+         "quest_status": "active"
       },
+      ...
       {
-         "quest_id":2,
-         "quest_name":"Campus Art & Murals",
-         "quest_thumbnail":"",
-         "quest_description":"",
-         "quest_rating":"4.0",
-         "estimated_time":"3000",
-         "incomplete":4,
-         "complete":0,
-         "quest_status":"inactive"
+         "quest_id": 2,
+         "quest_name": "Campus Art & Murals",
+         "quest_thumbnail": "...",
+         "quest_description": "...",
+         "quest_rating": "4.0",
+         "estimated_time": "3000",
+         "incomplete": 5,
+         "complete": 0,
+         "quest_status": "inactive"
       }
    ]
 }
