@@ -104,7 +104,7 @@ The final result combines both sets, tagging each quest with its status as eithe
 #### Request Parameters
 Key | Description | Type
 -- | -- | --
-`user_id` | unique ID to identify user | `string`
+`user_id` | unique ID to identify user | `int`
 
 #### Response Code
 Code | Description
@@ -149,6 +149,58 @@ Code | Description
 
 ### [`GET /users/<user_id>/quests/<quest_id>`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L142-L185)
 
+The API endpoint is designed to query the database (from the `quest_locations` table) to obtain detailed information about the quest a user has accepted. It first gets active quests before completed quests.
+
+The retrieved details include the quest and location IDs, location name, geographical coordinates (latitude and longitude), description, thumbnail, augmented reality (AR) file information, displacement, distance threshold, status, points, associated tags, the team code and other relevant data. 
+
+#### Request Parameters
+Key | Description | Type
+-- | -- | --
+`user_id` | unique ID to identify user | `int`
+`quest_id` | unique ID to identify quest | `int`
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
+ `404` | user (`user_id`) hasn’t accepted the quest (`quest_id`) |
+
+#### Returns
+```js
+{
+   "data":[
+      {
+         "quest_id":1,
+         "location_id":1,
+         "name":"The Duderstadt Center",
+         "latitude":"42.2912",
+         "longitude":"-83.7157",
+         "description":"",
+         "thumbnail":"",
+         "ar_enabled":true,
+         "distance_threshold":"100",
+         "status":"active",
+         "points":"50",
+         "tags":"Central Campus",
+         "team_code":"cjcrjl"
+      },
+      "..."{
+         "quest_id":1,
+         "location_id":3,
+         "name":"UGLI",
+         "latitude":"42.2912",
+         "longitude":"-83.7157",
+         "description":"",
+         "thumbnail":"",
+         "ar_enabled":true,
+         "distance_threshold":"100",
+         "status":"complete",
+         "points":"100",
+         "tags":"Central Campus,CSE""team_code":"cjcrjl"
+      }
+   ]
+}
+```
 
 ***
 
