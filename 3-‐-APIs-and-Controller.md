@@ -1,43 +1,45 @@
 # Overview
 
-We will be maintaining a backend engine that will be hosted on AWS. We will be using this backend to have our app communicate with our database. Information will be transferred between the frontend and backend via REST API calls. Below is an overview of the API our backend will provide:
+We will be maintaining a backend engine that will be hosted on AWS EC2. This backend will facilitate communication between our app and PostgreSQL database. Following the REST protocol, below are the various endpoints exposed to our SwiftUI client: 
 
-## Users API
+## [`GET /users/`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L49-L81)
+This endpoint returns all the users and their information (i.e. `first name`, `last name`, `username`, `avatar_url`, and `points`). The `points` column is computed by summing all the completed sub-quests stored in the `team_quest_locations_status` table. Furthermore, the ranking of each user is computed on this endpoint using the `DENSE_RANK` window function in PostgreSQL.
 
-These endpoints update and retrieve data from our Users database. The Users API handles:
+#### Request Parameters
 
-### `GET /users/`
+Key | Description | Type
+-- | -- | --
+ | | |
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
+
+
+#### Returns
 ```
-
-Returns all the users and their respective points
-
-Example request:
-curl https://3.142.74.134/users/ --insecure 
-
-Example response:
-200
 {
-	“data”: [
-		{
-		“user_id”: 1,
-	“first_name”: “Janice”,
-	“last_name”: “Liu”,
-	“username”: “jliu”,
-	“total_points”: “50”,
-	“ranking”: 1
-},
-		...
-		{
-		“user_id”: 4,
-	“first_name”: “Zach”,
-	“last_name”: “Weiss”,
-	“username”: “zjweiss”,
-	“total_points”: “0”,
-“ranking”: 2
-},
-	]
+    "data": [
+        {
+            "user_id": 1,
+            "first_name": "Janice",
+            "last_name": "Liu",
+            "username": "jliu",
+            "total_points": "50",
+            "ranking": 1
+        },
+        ...
+        {
+            "user_id": 4,
+            "first_name": "Zach",
+            "last_name": "Weiss",
+            "username": "zjweiss",
+            "total_points": "0",
+            "ranking": 2
+        }
+    ]
 }
-
 ```
 
 ### `GET /users/<user_id>/quests`
@@ -240,3 +242,5 @@ Example response:
 400 - team_id not provided
 404 - team_id doesn’t exist
 ```
+
+***
