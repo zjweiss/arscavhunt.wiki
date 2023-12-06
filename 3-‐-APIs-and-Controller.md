@@ -293,6 +293,8 @@ Code | Description
 
 ### [`POST /postmedia/`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L31-L46)
 
+The API endpoint is designed to save files in a /media directory for client use. The function retrieves the filename from the request parameters and the image content from the request's files. If an image is present, the function appends a timestamp to the filename to ensure uniqueness, saves the image using the FileSystemStorage, and returns the new filename along with its URL in a JSON response. If no image is provided, the function returns the original filename in the response.
+
 #### Request Parameters
 Key | Description | Type
 -- | -- | --
@@ -301,9 +303,19 @@ Key | Description | Type
 #### Request Body - `form-data`
 Key | Description | Type
 -- | -- | --
-filename | TODO | `string` |
-iamge | TODO | `file object` |
+filename | the name of the image/thumbnail | `string` |
+image | the image/thumbnail to be uploaded | `file object` |
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
 
 #### Returns
+```js
+{
+   "filename":"<filename>.jpg"
+}
+```
 
 ## Frontend APIs
