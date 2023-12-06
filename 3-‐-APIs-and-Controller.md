@@ -335,4 +335,4 @@ Our use of the MapKit API closely follows the approach given in the [Chatter Map
 
 In order to use MapKit, we must first prompt the user and [ask for permission](https://github.com/zjweiss/arscavhunt/blob/a906ab50c6fa21371ec8e4485460beb0be307a74/scavengARQuest/scavengARQuest.xcodeproj/project.pbxproj#L392) to use their location. This is accomplished by adding an entry to the `info.plist` via Xcode and requesting permission.
 
-We then create an instance of a 
+We then create an instance of an `Observable` `LocManager` class which is what does the location tracking and gets the GPS coordinates. Whenever we want to be getting a feed of GPSCoordinates, we call [`toggleUpdates`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/LocManager.swift#L50) which starts/stops the stream of coordinates. We access the current location [here](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/LocManager.swift#L40) via the `CLLocationUpdate.liveUpdates()` method call.
