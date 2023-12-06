@@ -319,3 +319,20 @@ Code | Description
 ```
 
 ## Frontend APIs
+
+The two main frontend APIs that we used are Apple's ARKit and MapKit. Much of the explanation of our use of these APIs is explained in our Model and Engine wiki page, but we will explain the specific API interfaces used here.
+
+### `ARKit`
+
+In order to use ARKit, we must first prompt the user and [ask for permission](https://github.com/zjweiss/arscavhunt/blob/a906ab50c6fa21371ec8e4485460beb0be307a74/scavengARQuest/scavengARQuest.xcodeproj/project.pbxproj#L390) to use their camera. This is accomplished by adding an entry to the `info.plist` via Xcode and requesting permission. When the app opens the camera, it will prompt the user to grant camera permission. We also added a requirement to the `info.plist` that the phone must be able to [use ARKit](https://github.com/zjweiss/arscavhunt/blob/a906ab50c6fa21371ec8e4485460beb0be307a74/scavengARQuest/scavengARQuest.xcodeproj/project.pbxproj#L396).
+
+Once we have the camera permission, we can then begin using `ARKit` to overlay the models on the screen. Our general approach for doing this is by creating a blank `SCNScene` and then adding the model on top of it. Since the models that our app is using are stored in `.scn` files, these models are in Scenes themselves. `ARKit` can only display one scene at a time, so we open these files as their own `SCNScene` and [extract](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/ARDelegate.swift#L28) the model from that scene. There were two different structures for the models that we used, so some of them had to be ["double unwraped"](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/ARDelegate.swift#L33) as can be seen here.
+
+Once these models are extracted, we use the [`position`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/ARDelegate.swift#L37) attribute of the model node to set its position. We then take that model node and add it as a child node to the blank `SCNScene` and set the [lighting](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/scavengARQuest/scavengARQuest/ARDelegate.swift#L24C1-L25C1) so that we could see the colors on the model. 
+
+### `MapKit`
+Our use of the MapKit API closely follows the approach given in the [Chatter Maps](https://eecs441.eecs.umich.edu/asns/maps-swiftUI) lab.
+
+In order to use MapKit, we must first prompt the user and [ask for permission](https://github.com/zjweiss/arscavhunt/blob/a906ab50c6fa21371ec8e4485460beb0be307a74/scavengARQuest/scavengARQuest.xcodeproj/project.pbxproj#L392) to use their location. This is accomplished by adding an entry to the `info.plist` via Xcode and requesting permission.
+
+We then create an instance of a 
