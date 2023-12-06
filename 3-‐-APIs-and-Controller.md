@@ -7,7 +7,7 @@ We will be maintaining a backend engine that will be hosted on AWS. We will be u
 These endpoints update and retrieve data from our Users database. The Users API handles:
 
 ### `GET /users/`
-`test`GET /users/ ✅
+>```GET /users/ ✅
 
 Returns all the users and their respective points
 
@@ -36,7 +36,7 @@ Example response:
 “ranking”: 2
 },
 	]
-}`
+}```
 
 ### `GET /users/<user_id>/quests`
 
