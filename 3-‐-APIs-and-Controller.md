@@ -151,7 +151,7 @@ Code | Description
 
 The API endpoint is designed to query the database (from the `quest_locations` table) to obtain detailed information about the quest a user has accepted. It first gets active quests before completed quests.
 
-The retrieved details include the quest and location IDs, location name, geographical coordinates (latitude and longitude), description, thumbnail, augmented reality (AR) file information, displacement, distance threshold, status, points, associated tags, the team code and other relevant data. 
+The retrieved details include the quest and location IDs, location name, geographical coordinates (latitude and longitude), description, thumbnail, augmented reality (AR) file information, displacement, distance threshold, status, points, associated tags, and the team code.
 
 #### Request Parameters
 Key | Description | Type
@@ -206,6 +206,30 @@ Code | Description
 
 ### [`POST /login/`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L188-L226)
 
+The API endpoint is designed to check if a username exists and if so query the database (from the `users` table) to retrieve user information, including user ID, first name, last name, username, avatar URL, and accumulated points from completed quests.
+
+The function utilizes common table expressions (CTEs) to organize the SQL queries efficiently. If a matching user is found, the function returns a JSON response indicating a valid user status along with the user's details.  
+
+#### Request Parameters
+Key | Description | Type
+-- | -- | --
+`username` | name to identify user | `string`
+
+
+#### Response Code
+Code | Description
+-- | --
+ `200` | Success | 
+ `404` | user (`username`) does not exist |
+
+#### Returns
+```js
+
+{
+   "team_code":"cjcrjl"
+}
+
+```
 ***
 
 ### [`POST /users/<user_id>/quests/<quest_id>/accept`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L260-L326)
