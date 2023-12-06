@@ -51,7 +51,7 @@ Code | Description
 
 ### [`GET /teams/<team_id>`](https://github.com/zjweiss/arscavhunt/blob/40bd0b7272eb02ef93f707cc20b487b9aec743a8/server/app/views.py#L329-L362)
 
-**DESCRIPTION HERE**
+The API endpoint is designed to return a list of users who belong to a specified team, identified through an invite code. It also provides functionality that is beneficial for acquiring user avatars, enhancing the overall user experience. The response includes user data such as ID, first name, last name, username, and, if available, the URL of their avatar.
 
 #### Request Parameters
 Key | Description | Type
