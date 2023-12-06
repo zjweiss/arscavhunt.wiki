@@ -7,36 +7,11 @@ We will be maintaining a backend engine that will be hosted on AWS. We will be u
 These endpoints update and retrieve data from our Users database. The Users API handles:
 
 ### `GET /users/`
->```GET /users/ ✅
+```
+test
+YUHH
 
-Returns all the users and their respective points
-
-Example request:
-curl https://3.142.74.134/users/ --insecure 
-
-Example response:
-200
-{
-	“data”: [
-		{
-		“user_id”: 1,
-	“first_name”: “Janice”,
-	“last_name”: “Liu”,
-	“username”: “jliu”,
-	“total_points”: “50”,
-	“ranking”: 1
-},
-		...
-		{
-		“user_id”: 4,
-	“first_name”: “Zach”,
-	“last_name”: “Weiss”,
-	“username”: “zjweiss”,
-	“total_points”: “0”,
-“ranking”: 2
-},
-	]
-}```
+```
 
 ### `GET /users/<user_id>/quests`
 
